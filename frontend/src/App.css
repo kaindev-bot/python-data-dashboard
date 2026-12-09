@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f6f7f9; color: #222; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+header h1 { margin: 0 0 4px; }
+.subtitle { color: #666; margin: 0 0 24px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.card { background: #fff; border: 1px solid #e3e5e8; border-radius: 8px; padding: 16px; }
+.card h2 { font-size: 15px; margin: 0 0 8px; color: #555; }
+.card .big { font-size: 28px; font-weight: 700; margin: 0 0 8px; }
+.card p { margin: 2px 0; color: #666; font-size: 14px; }
+.chart-block { background: #fff; border: 1px solid #e3e5e8; border-radius: 8px; padding: 16px; margin-bottom: 24px; }
+.chart-block h2 { margin: 0 0 12px; font-size: 17px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; font-size: 13px; color: #555; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 4px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; }
+th { color: #555; }
+.error { color: #b3261e; }
+footer { color: #888; font-size: 13px; }
